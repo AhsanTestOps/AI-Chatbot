@@ -1,0 +1,7 @@
+langchain-google-genai
+langchain-core
+python-dotenv
+streamlit
+langchain-community
+langserve
+google-generativeai
